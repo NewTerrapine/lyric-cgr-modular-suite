@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# Notebooks / local artifacts
+.ipynb_checkpoints/
+*.wav
+*.mid
+*.midi
+*.png
+*.jpg
+*.csv
+!data/.gitkeep
+
+# Build / dist
+dist/
+build/
+*.egg-info/
